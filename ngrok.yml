@@ -1,0 +1,7 @@
+version: 2
+log_level: debug
+tunnels:
+    api:
+        proto: http
+        addr: api:8080
+        domain: ${NGROK_URL}
